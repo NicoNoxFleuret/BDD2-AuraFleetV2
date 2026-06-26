@@ -1,0 +1,58 @@
+[
+  {
+    "equipoId": 1,
+    "nombreEquipo": "Alfa Squad",
+    "fechaCreacion": "2026-02-20",
+    "capitanId": 2,
+    "patrocinadores": [
+      {
+        "nombrePatrocinador": "RedBull",
+        "montoContrato": 5000.00
+      },
+      {
+        "nombrePatrocinador": "Logitech",
+        "montoContrato": 2500.00
+      }
+    ],
+    "jugadores": [
+      {
+        "usuarioId": 2,
+        "nombreUsuario": "Carlos",
+        "apellidoUsuario": "Mendoza",
+        "apodoGamer": "CharliM"
+      },
+      {
+        "usuarioId": 4,
+        "nombreUsuario": "Sofia",
+        "apellidoUsuario": "Chavez",
+        "apodoGamer": "SofyCh"
+      }
+    ]
+  },
+  {
+    "equipoId": 2,
+    "nombreEquipo": "Omega Gaming",
+    "fechaCreacion": "2026-03-01",
+    "capitanId": 6,
+    "patrocinadores": [
+      {
+        "nombrePatrocinador": "Monster Energy",
+        "montoContrato": 4500.00
+      }
+    ],
+    "jugadores": [
+      {
+        "usuarioId": 6,
+        "nombreUsuario": "Luis",
+        "apellidoUsuario": "Ramirez",
+        "apodoGamer": "LuisOm"
+      },
+      {
+        "usuarioId": 7,
+        "nombreUsuario": "Ana",
+        "apellidoUsuario": "Torres",
+        "apodoGamer": "AnaT"
+      }
+    ]
+  }
+]

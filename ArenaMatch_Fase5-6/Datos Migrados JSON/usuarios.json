@@ -1,0 +1,52 @@
+[
+  {
+    "usuarioId": 1,
+    "nombreUsuario": "Adrian",
+    "apellidoUsuario": "Morales",
+    "emailUsuario": "adrian@arenamatch.com",
+    "passwordHash": "pbkdf2_sha256$1200000$LHLdXOHJUu61dYZ4soYgE5$Cv53YJ/akdsrmtG/5G1mU91RhPKobWDV2uHWKlLddv8=",
+    "tipoUsuario": "Administrador",
+    "fechaRegistro": "2026-01-10",
+    "torneos_jugados": []
+  },
+  {
+    "usuarioId": 2,
+    "nombreUsuario": "Carlos",
+    "apellidoUsuario": "Mendoza",
+    "emailUsuario": "carlos@gmail.com",
+    "passwordHash": "pbkdf2_sha256$1200000$LHLdXOHJUu61dYZ4soYgE5$Cv53YJ/akdsrmtG/5G1mU91RhPKobWDV2uHWKlLddv8=",
+    "tipoUsuario": "Jugador",
+    "fechaRegistro": "2026-02-15",
+    "torneos_jugados": [10, 11]
+  },
+  {
+    "usuarioId": 3,
+    "nombreUsuario": "Roberto",
+    "apellidoUsuario": "Gomez",
+    "emailUsuario": "roberto_referee@gmail.com",
+    "passwordHash": "pbkdf2_sha256$1200000$LHLdXOHJUu61dYZ4soYgE5$Cv53YJ/akdsrmtG/5G1mU91RhPKobWDV2uHWKlLddv8=",
+    "tipoUsuario": "Arbitro",
+    "fechaRegistro": "2026-03-01",
+    "torneos_jugados": []
+  },
+  {
+    "usuarioId": 4,
+    "nombreUsuario": "Sofia",
+    "apellidoUsuario": "Chavez",
+    "emailUsuario": "sofia_gamer@hotmail.com",
+    "passwordHash": "pbkdf2_sha256$1200000$LHLdXOHJUu61dYZ4soYgE5$Cv53YJ/akdsrmtG/5G1mU91RhPKobWDV2uHWKlLddv8=",
+    "tipoUsuario": "Jugador",
+    "fechaRegistro": "2026-03-12",
+    "torneos_jugados": [10]
+  },
+  {
+    "usuarioId": 5,
+    "nombreUsuario": "Marcos",
+    "apellidoUsuario": "Solis",
+    "emailUsuario": "marcos_sponsor@redbull.com",
+    "passwordHash": "pbkdf2_sha256$1200000$LHLdXOHJUu61dYZ4soYgE5$Cv53YJ/akdsrmtG/5G1mU91RhPKobWDV2uHWKlLddv8=",
+    "tipoUsuario": "Patrocinador",
+    "fechaRegistro": "2026-04-05",
+    "torneos_jugados": []
+  }
+]

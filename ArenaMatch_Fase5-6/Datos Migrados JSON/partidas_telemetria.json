@@ -1,0 +1,180 @@
+[
+  {
+    "partidaId": 1,
+    "torneoId": 10,
+    "nombreTorneo": "Copa Latinoamericana LoL 2026",
+    "videojuego": "League of Legends",
+    "fechaHoraFin": "2026-06-24T15:30:00",
+    "equipo1": {
+      "equipoId": 1,
+      "nombreEquipo": "Alfa Squad",
+      "resultado": "Victoria",
+      "estadisticas_equipo": {
+        "torresDestruidas": 8,
+        "dragonesEliminados": 3,
+        "baronesEliminados": 1
+      },
+      "jugadores": [
+        {
+          "usuarioId": 2,
+          "nombreUsuario": "Carlos",
+          "kills": 12,
+          "deaths": 2,
+          "assists": 8,
+          "oroAcumulado": 15400,
+          "subditosAsesinados": 210
+        },
+        {
+          "usuarioId": 4,
+          "nombreUsuario": "Sofia",
+          "kills": 3,
+          "deaths": 4,
+          "assists": 15,
+          "oroAcumulado": 11200,
+          "subditosAsesinados": 45
+        }
+      ]
+    },
+    "equipo2": {
+      "equipoId": 2,
+      "nombreEquipo": "Omega Gaming",
+      "resultado": "Derrota",
+      "estadisticas_equipo": {
+        "torresDestruidas": 2,
+        "dragonesEliminados": 1,
+        "baronesEliminados": 0
+      },
+      "jugadores": [
+        {
+          "usuarioId": 6,
+          "nombreUsuario": "Luis",
+          "kills": 2,
+          "deaths": 8,
+          "assists": 3,
+          "oroAcumulado": 9800,
+          "subditosAsesinados": 185
+        },
+        {
+          "usuarioId": 7,
+          "nombreUsuario": "Ana",
+          "kills": 4,
+          "deaths": 7,
+          "assists": 1,
+          "oroAcumulado": 10500,
+          "subditosAsesinados": 190
+        }
+      ]
+    }
+  },
+  {
+    "partidaId": 2,
+    "torneoId": 11,
+    "nombreTorneo": "Valorant Challengers Latam",
+    "videojuego": "Valorant",
+    "fechaHoraFin": "2026-06-24T16:45:00",
+    "rondasTotales": 24,
+    "equipo1": {
+      "equipoId": 1,
+      "nombreEquipo": "Alfa Squad",
+      "resultado": "Victoria",
+      "rondasGanadas": 13,
+      "jugadores": [
+        {
+          "usuarioId": 2,
+          "nombreUsuario": "Carlos",
+          "kills": 22,
+          "deaths": 14,
+          "assists": 5,
+          "headshots": 12,
+          "precision": 0.45,
+          "habilidadesUsadas": 18
+        },
+        {
+          "usuarioId": 4,
+          "nombreUsuario": "Sofia",
+          "kills": 18,
+          "deaths": 10,
+          "assists": 12,
+          "headshots": 8,
+          "precision": 0.38,
+          "habilidadesUsadas": 24
+        }
+      ]
+    },
+    "equipo2": {
+      "equipoId": 2,
+      "nombreEquipo": "Omega Gaming",
+      "resultado": "Derrota",
+      "rondasGanadas": 11,
+      "jugadores": [
+        {
+          "usuarioId": 6,
+          "nombreUsuario": "Luis",
+          "kills": 15,
+          "deaths": 18,
+          "assists": 8,
+          "headshots": 7,
+          "precision": 0.32,
+          "habilidadesUsadas": 14
+        },
+        {
+          "usuarioId": 7,
+          "nombreUsuario": "Ana",
+          "kills": 12,
+          "deaths": 20,
+          "assists": 4,
+          "headshots": 5,
+          "precision": 0.28,
+          "habilidadesUsadas": 10
+        }
+      ]
+    }
+  },
+  {
+    "partidaId": 3,
+    "torneoId": 12,
+    "nombreTorneo": "EA FC Masters 2026",
+    "videojuego": "EA Sports FC",
+    "fechaHoraFin": "2026-06-24T17:15:00",
+    "equipo1": {
+      "equipoId": 1,
+      "nombreEquipo": "Alfa Squad",
+      "resultado": "Derrota",
+      "goles": 1,
+      "estadisticas_equipo": {
+        "posesion": 0.48,
+        "tirosPuerta": 5,
+        "faltas": 6,
+        "tarjetasAmarillas": 1,
+        "tarjetasRojas": 0,
+        "pasesCompletados": 120
+      },
+      "jugadores": [
+        {
+          "usuarioId": 2,
+          "nombreUsuario": "Carlos"
+        }
+      ]
+    },
+    "equipo2": {
+      "equipoId": 2,
+      "nombreEquipo": "Omega Gaming",
+      "resultado": "Victoria",
+      "goles": 3,
+      "estadisticas_equipo": {
+        "posesion": 0.52,
+        "tirosPuerta": 8,
+        "faltas": 4,
+        "tarjetasAmarillas": 0,
+        "tarjetasRojas": 0,
+        "pasesCompletados": 145
+      },
+      "jugadores": [
+        {
+          "usuarioId": 6,
+          "nombreUsuario": "Luis"
+        }
+      ]
+    }
+  }
+]
